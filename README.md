@@ -1,7 +1,7 @@
  Hi, i am, MAHANTESH RATHOD !
 
  B.E  CSE Student 
-
+Web developer 
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/__mr____rathod) 
